@@ -219,7 +219,7 @@ The RGB LED is green while the motors run and off when they're stopped.
 
 ### Demo Video
 
-**Video:** PASTE_VIDEO_LINK_HERE
+**Video:** https://youtube.com/shorts/GUHPUBGfxxc?is=dvA2ptUztfX44vwz
 
 ---
 
